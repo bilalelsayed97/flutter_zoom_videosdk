@@ -1,0 +1,1 @@
+../../../../.symlinks/plugins/device_info_plus/ios/device_info_plus/Sources/device_info_plus/include/device_info_plus/FPPDeviceInfoPlusPlugin.h

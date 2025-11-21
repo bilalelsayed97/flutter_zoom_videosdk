@@ -1,0 +1,62 @@
+PODS:
+  - device_info_plus (0.0.1):
+    - Flutter
+  - Flutter (1.0.0)
+  - flutter_zoom_videosdk (0.0.1):
+    - Flutter
+    - ZoomVideoSDK/CptShare (= 1.14.0)
+    - ZoomVideoSDK/zm_annoter_dynamic (= 1.14.0)
+    - ZoomVideoSDK/zoomcml (= 1.14.0)
+    - ZoomVideoSDK/ZoomVideoSDK (= 1.14.0)
+  - image_picker_ios (0.0.1):
+    - Flutter
+  - path_provider_foundation (0.0.1):
+    - Flutter
+    - FlutterMacOS
+  - permission_handler_apple (9.3.0):
+    - Flutter
+  - ZoomVideoSDK/CptShare (1.14.0)
+  - ZoomVideoSDK/zm_annoter_dynamic (1.14.0)
+  - ZoomVideoSDK/zoomcml (1.14.0)
+  - ZoomVideoSDK/ZoomVideoSDK (1.14.0)
+  - ZoomVideoSDK/ZoomVideoSDKScreenShare (1.14.0)
+
+DEPENDENCIES:
+  - device_info_plus (from `.symlinks/plugins/device_info_plus/ios`)
+  - Flutter (from `Flutter`)
+  - flutter_zoom_videosdk (from `.symlinks/plugins/flutter_zoom_videosdk/ios`)
+  - image_picker_ios (from `.symlinks/plugins/image_picker_ios/ios`)
+  - path_provider_foundation (from `.symlinks/plugins/path_provider_foundation/darwin`)
+  - permission_handler_apple (from `.symlinks/plugins/permission_handler_apple/ios`)
+  - ZoomVideoSDK/ZoomVideoSDKScreenShare (= 1.14.0)
+
+SPEC REPOS:
+  trunk:
+    - ZoomVideoSDK
+
+EXTERNAL SOURCES:
+  device_info_plus:
+    :path: ".symlinks/plugins/device_info_plus/ios"
+  Flutter:
+    :path: Flutter
+  flutter_zoom_videosdk:
+    :path: ".symlinks/plugins/flutter_zoom_videosdk/ios"
+  image_picker_ios:
+    :path: ".symlinks/plugins/image_picker_ios/ios"
+  path_provider_foundation:
+    :path: ".symlinks/plugins/path_provider_foundation/darwin"
+  permission_handler_apple:
+    :path: ".symlinks/plugins/permission_handler_apple/ios"
+
+SPEC CHECKSUMS:
+  device_info_plus: 21fcca2080fbcd348be798aa36c3e5ed849eefbe
+  Flutter: e0871f40cf51350855a761d2e70bf5af5b9b5de7
+  flutter_zoom_videosdk: 85e4d7282ab37df07ae23ff48b925e2177e2e605
+  image_picker_ios: 7fe1ff8e34c1790d6fff70a32484959f563a928a
+  path_provider_foundation: 080d55be775b7414fd5a5ef3ac137b97b097e564
+  permission_handler_apple: 4ed2196e43d0651e8ff7ca3483a069d469701f2d
+  ZoomVideoSDK: b3efe535b8c8e8ff76af7d2d678a00a95af9ec0e
+
+PODFILE CHECKSUM: fae75457f00b1860936e690d7ab53a18c2b38e44
+
+COCOAPODS: 1.16.2

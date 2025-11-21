@@ -1,0 +1,5 @@
+${PODS_ROOT}/Target Support Files/ZoomVideoSDK-CptShare-ZoomVideoSDK-zm_annoter_dynamic-zoomcml/ZoomVideoSDK-CptShare-ZoomVideoSDK-zm_annoter_dynamic-zoomcml-xcframeworks.sh
+${PODS_ROOT}/ZoomVideoSDK/zoom-video-sdk-iOS/CptShare.xcframework
+${PODS_ROOT}/ZoomVideoSDK/zoom-video-sdk-iOS/ZoomVideoSDK.xcframework
+${PODS_ROOT}/ZoomVideoSDK/zoom-video-sdk-iOS/zm_annoter_dynamic.xcframework
+${PODS_ROOT}/ZoomVideoSDK/zoom-video-sdk-iOS/zoomcml.xcframework

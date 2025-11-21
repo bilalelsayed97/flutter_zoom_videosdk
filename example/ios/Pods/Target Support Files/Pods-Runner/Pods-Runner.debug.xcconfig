@@ -1,0 +1,19 @@
+CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO
+EMBEDDED_CONTENT_CONTAINS_SWIFT = YES
+EXCLUDED_ARCHS[sdk=iphonesimulator*] = arm64
+FRAMEWORK_SEARCH_PATHS = $(inherited) "${PODS_ROOT}/ZoomVideoSDK/zoom-video-sdk-iOS" "${PODS_XCFRAMEWORKS_BUILD_DIR}/ZoomVideoSDK/CptShare" "${PODS_XCFRAMEWORKS_BUILD_DIR}/ZoomVideoSDK/ZoomVideoSDK" "${PODS_XCFRAMEWORKS_BUILD_DIR}/ZoomVideoSDK/zm_annoter_dynamic" "${PODS_XCFRAMEWORKS_BUILD_DIR}/ZoomVideoSDK/zoomcml"
+GCC_PREPROCESSOR_DEFINITIONS = $(inherited) COCOAPODS=1
+HEADER_SEARCH_PATHS = $(inherited) "${PODS_ROOT}/Headers/Public" "${PODS_ROOT}/Headers/Public/device_info_plus" "${PODS_ROOT}/Headers/Public/flutter_zoom_videosdk" "${PODS_ROOT}/Headers/Public/image_picker_ios" "${PODS_ROOT}/Headers/Public/permission_handler_apple"
+LD_RUNPATH_SEARCH_PATHS = $(inherited) /usr/lib/swift '@executable_path/Frameworks' '@loader_path/Frameworks'
+LIBRARY_SEARCH_PATHS = $(inherited) "${PODS_CONFIGURATION_BUILD_DIR}/device_info_plus" "${PODS_CONFIGURATION_BUILD_DIR}/flutter_zoom_videosdk" "${PODS_CONFIGURATION_BUILD_DIR}/image_picker_ios" "${PODS_CONFIGURATION_BUILD_DIR}/path_provider_foundation" "${PODS_CONFIGURATION_BUILD_DIR}/permission_handler_apple" "${TOOLCHAIN_DIR}/usr/lib/swift/${PLATFORM_NAME}" /usr/lib/swift $(TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)/ $(SDKROOT)/usr/lib/swift
+OTHER_CFLAGS = $(inherited) -fmodule-map-file="${PODS_CONFIGURATION_BUILD_DIR}/path_provider_foundation/path_provider_foundation.modulemap" -fmodule-map-file="${PODS_ROOT}/Headers/Private/image_picker_ios/image_picker_ios.modulemap" -fmodule-map-file="${PODS_ROOT}/Headers/Public/device_info_plus/device_info_plus.modulemap" -fmodule-map-file="${PODS_ROOT}/Headers/Public/flutter_zoom_videosdk/flutter_zoom_videosdk.modulemap"
+OTHER_LDFLAGS = $(inherited) -ObjC -l"device_info_plus" -l"flutter_zoom_videosdk" -l"image_picker_ios" -l"path_provider_foundation" -l"permission_handler_apple" -framework "CptShare" -framework "ZoomVideoSDK" -framework "zm_annoter_dynamic" -framework "zoomcml"
+OTHER_MODULE_VERIFIER_FLAGS = $(inherited) "-F${PODS_CONFIGURATION_BUILD_DIR}/Flutter" "-F${PODS_CONFIGURATION_BUILD_DIR}/ZoomVideoSDK-CptShare-ZoomVideoSDK-zm_annoter_dynamic-zoomcml" "-F${PODS_CONFIGURATION_BUILD_DIR}/device_info_plus" "-F${PODS_CONFIGURATION_BUILD_DIR}/flutter_zoom_videosdk" "-F${PODS_CONFIGURATION_BUILD_DIR}/image_picker_ios" "-F${PODS_CONFIGURATION_BUILD_DIR}/path_provider_foundation" "-F${PODS_CONFIGURATION_BUILD_DIR}/permission_handler_apple"
+OTHER_SWIFT_FLAGS = $(inherited) -D COCOAPODS -Xcc -fmodule-map-file="${PODS_CONFIGURATION_BUILD_DIR}/path_provider_foundation/path_provider_foundation.modulemap" -Xcc -fmodule-map-file="${PODS_ROOT}/Headers/Private/image_picker_ios/image_picker_ios.modulemap" -Xcc -fmodule-map-file="${PODS_ROOT}/Headers/Public/device_info_plus/device_info_plus.modulemap" -Xcc -fmodule-map-file="${PODS_ROOT}/Headers/Public/flutter_zoom_videosdk/flutter_zoom_videosdk.modulemap"
+PODS_BUILD_DIR = ${BUILD_DIR}
+PODS_CONFIGURATION_BUILD_DIR = ${PODS_BUILD_DIR}/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)
+PODS_PODFILE_DIR_PATH = ${SRCROOT}/.
+PODS_ROOT = ${SRCROOT}/Pods
+PODS_XCFRAMEWORKS_BUILD_DIR = $(PODS_CONFIGURATION_BUILD_DIR)/XCFrameworkIntermediates
+SWIFT_INCLUDE_PATHS = $(inherited) "${PODS_CONFIGURATION_BUILD_DIR}/path_provider_foundation"
+USE_RECURSIVE_SCRIPT_INPUTS_IN_SCRIPT_PHASES = YES

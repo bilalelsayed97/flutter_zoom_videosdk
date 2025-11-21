@@ -1,0 +1,6 @@
+module flutter_zoom_videosdk {
+  umbrella header "flutter_zoom_videosdk-umbrella.h"
+
+  export *
+  module * { export * }
+}
