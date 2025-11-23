@@ -1587,14 +1587,14 @@ public class FlutterZoomVideoSdkPlugin implements FlutterPlugin, MethodCallHandl
   @Override
   public void onStopIncomingLiveStreamResponse(boolean bSuccess, String streamKeyID) {
 
+  }
+
+
   @Override
   public void onSubSessionManagerHandle(ZoomVideoSDKSubSessionManager subSessionManager) {
     Log.d(DEBUG_TAG, "onSubSessionManagerHandle");
     // SubSession functionality can be added in the future if needed
   }
-
-  }
-
   // -----------------------------------------------------------------------------------------------
   // endregion
   // -----------------------------------------------------------------------------------------------
