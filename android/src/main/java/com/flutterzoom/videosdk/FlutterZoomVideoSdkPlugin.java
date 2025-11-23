@@ -86,6 +86,7 @@ import us.zoom.sdk.ZoomVideoSDKShareAction;
 import us.zoom.sdk.ZoomVideoSDKShareHelper;
 import us.zoom.sdk.ZoomVideoSDKShareStatus;
 import us.zoom.sdk.ZoomVideoSDKTestMicStatus;
+import us.zoom.sdk.ZoomVideoSDKSubSessionManager;
 import us.zoom.sdk.ZoomVideoSDKUser;
 import us.zoom.sdk.ZoomVideoSDKUserHelper;
 import us.zoom.sdk.ZoomVideoSDKVideoCanvas;
@@ -904,9 +905,7 @@ public class FlutterZoomVideoSdkPlugin implements FlutterPlugin, MethodCallHandl
     message.put("sessionUser", FlutterZoomVideoSdkUser.jsonUser(mySelf));
     params.put("message", message);
     if (eventSink != null) {
-      if (eventSink != null) {
       eventSink.success(params);
-    }
     } else {
       Log.w(DEBUG_TAG, "onSessionJoin: eventSink is null, cannot send event");
     }
@@ -928,9 +927,7 @@ public class FlutterZoomVideoSdkPlugin implements FlutterPlugin, MethodCallHandl
     message.put("reason", FlutterZoomVideoSdkSessionLeaveReason.valueOf(reason));
     params.put("message", message);
 
-    if (eventSink != null) {
-      eventSink.success(params);
-    }
+    eventSink.success(params);
   }
 
   @Override
@@ -954,9 +951,7 @@ public class FlutterZoomVideoSdkPlugin implements FlutterPlugin, MethodCallHandl
     message.put("errorType", FlutterZoomVideoSdkErrors.valueOf(errorCode));
     params.put("message", message);
 
-    if (eventSink != null) {
-      eventSink.success(params);
-    }
+    eventSink.success(params);
 
   }
 
@@ -973,9 +968,7 @@ public class FlutterZoomVideoSdkPlugin implements FlutterPlugin, MethodCallHandl
     message.put("remoteUsers", FlutterZoomVideoSdkUser.jsonUserArray(remoteUsers));
     params.put("message", message);
 
-    if (eventSink != null) {
-      eventSink.success(params);
-    }
+    eventSink.success(params);
 
   }
 
@@ -992,9 +985,7 @@ public class FlutterZoomVideoSdkPlugin implements FlutterPlugin, MethodCallHandl
     message.put("remoteUsers", FlutterZoomVideoSdkUser.jsonUserArray(remoteUsers));
     params.put("message", message);
 
-    if (eventSink != null) {
-      eventSink.success(params);
-    }
+    eventSink.success(params);
 
   }
 
@@ -1009,9 +1000,7 @@ public class FlutterZoomVideoSdkPlugin implements FlutterPlugin, MethodCallHandl
     message.put("changedUsers", FlutterZoomVideoSdkUser.jsonUserArray(userList));
     params.put("message", message);
 
-    if (eventSink != null) {
-      eventSink.success(params);
-    }
+    eventSink.success(params);
 
   }
 
@@ -1026,9 +1015,7 @@ public class FlutterZoomVideoSdkPlugin implements FlutterPlugin, MethodCallHandl
     message.put("changedUsers", FlutterZoomVideoSdkUser.jsonUserArray(userList));
     params.put("message", message);
 
-    if (eventSink != null) {
-      eventSink.success(params);
-    }
+    eventSink.success(params);
 
   }
 
@@ -1050,9 +1037,7 @@ public class FlutterZoomVideoSdkPlugin implements FlutterPlugin, MethodCallHandl
     message.put("shareAction", FlutterZoomVideoSdkShareAction.jsonShareAction(shareAction));
     params.put("message", message);
 
-    if (eventSink != null) {
-      eventSink.success(params);
-    }
+    eventSink.success(params);
   }
 
   @Override
@@ -1066,9 +1051,7 @@ public class FlutterZoomVideoSdkPlugin implements FlutterPlugin, MethodCallHandl
     message.put("status", FlutterZoomVideoSdkLiveStreamStatus.valueOf(status));
     params.put("message", message);
 
-    if (eventSink != null) {
-      eventSink.success(params);
-    }
+    eventSink.success(params);
 
   }
 
@@ -1082,9 +1065,7 @@ public class FlutterZoomVideoSdkPlugin implements FlutterPlugin, MethodCallHandl
     message.put("message", FlutterZoomVideoSdkChatMessage.jsonMessage(messageItem));
     params.put("message", message);
 
-    if (eventSink != null) {
-      eventSink.success(params);
-    }
+    eventSink.success(params);
 
   }
 
@@ -1100,9 +1081,7 @@ public class FlutterZoomVideoSdkPlugin implements FlutterPlugin, MethodCallHandl
     message.put("type", FlutterZoomVideosSkChatMessageDeleteType.valueOf(deleteBy));
     params.put("message", message);
 
-    if (eventSink != null) {
-      eventSink.success(params);
-    }
+    eventSink.success(params);
 
   }
 
@@ -1117,9 +1096,7 @@ public class FlutterZoomVideoSdkPlugin implements FlutterPlugin, MethodCallHandl
     message.put("changedUser", FlutterZoomVideoSdkUser.jsonUser(userInfo));
     params.put("message", message);
 
-    if (eventSink != null) {
-      eventSink.success(params);
-    }
+    eventSink.success(params);
 
   }
 
@@ -1134,9 +1111,7 @@ public class FlutterZoomVideoSdkPlugin implements FlutterPlugin, MethodCallHandl
     message.put("changedUser", FlutterZoomVideoSdkUser.jsonUser(user));
     params.put("message", message);
 
-    if (eventSink != null) {
-      eventSink.success(params);
-    }
+    eventSink.success(params);
 
   }
 
@@ -1151,9 +1126,7 @@ public class FlutterZoomVideoSdkPlugin implements FlutterPlugin, MethodCallHandl
     message.put("changedUser", FlutterZoomVideoSdkUser.jsonUser(user));
     params.put("message", message);
 
-    if (eventSink != null) {
-      eventSink.success(params);
-    }
+    eventSink.success(params);
 
   }
 
@@ -1168,9 +1141,7 @@ public class FlutterZoomVideoSdkPlugin implements FlutterPlugin, MethodCallHandl
     message.put("changedUsers", FlutterZoomVideoSdkUser.jsonUserArray(list));
     params.put("message", message);
 
-    if (eventSink != null) {
-      eventSink.success(params);
-    }
+    eventSink.success(params);
 
   }
 
@@ -1184,9 +1155,7 @@ public class FlutterZoomVideoSdkPlugin implements FlutterPlugin, MethodCallHandl
     params.put("name", "onSessionNeedPassword");
     params.put("message","onSessionNeedPassword");
 
-    if (eventSink != null) {
-      eventSink.success(params);
-    }
+    eventSink.success(params);
 
   }
 
@@ -1200,9 +1169,7 @@ public class FlutterZoomVideoSdkPlugin implements FlutterPlugin, MethodCallHandl
     params.put("name", "onSessionPasswordWrong");
     params.put("message","onSessionPasswordWrong");
 
-    if (eventSink != null) {
-      eventSink.success(params);
-    }
+    eventSink.success(params);
 
   }
 
@@ -1236,9 +1203,7 @@ public class FlutterZoomVideoSdkPlugin implements FlutterPlugin, MethodCallHandl
     message.put("command", strCmd);
     params.put("message", message);
 
-    if (eventSink != null) {
-      eventSink.success(params);
-    }
+    eventSink.success(params);
 
   }
 
@@ -1253,9 +1218,7 @@ public class FlutterZoomVideoSdkPlugin implements FlutterPlugin, MethodCallHandl
     message.put("success", isSuccess);
     params.put("message", message);
 
-    if (eventSink != null) {
-      eventSink.success(params);
-    }
+    eventSink.success(params);
 
   }
 
@@ -1273,9 +1236,7 @@ public class FlutterZoomVideoSdkPlugin implements FlutterPlugin, MethodCallHandl
     message.put("status", FlutterZoomVideoSdkRecordingStatus.valueOf(status));
     params.put("message", message);
 
-    if (eventSink != null) {
-      eventSink.success(params);
-    }
+    eventSink.success(params);
   }
 
   @Override
@@ -1286,9 +1247,7 @@ public class FlutterZoomVideoSdkPlugin implements FlutterPlugin, MethodCallHandl
     params.put("name", "onHostAskUnmute");
     params.put("message", "onHostAskUnmute");
 
-    if (eventSink != null) {
-      eventSink.success(params);
-    }
+    eventSink.success(params);
 
   }
 
@@ -1304,9 +1263,7 @@ public class FlutterZoomVideoSdkPlugin implements FlutterPlugin, MethodCallHandl
     message.put("reason", FlutterZoomVideoSdkPhoneFailedReason.valueOf(reason));
     params.put("message", message);
 
-    if (eventSink != null) {
-      eventSink.success(params);
-    }
+    eventSink.success(params);
 
   }
 
@@ -1327,9 +1284,7 @@ public class FlutterZoomVideoSdkPlugin implements FlutterPlugin, MethodCallHandl
     message.put("user", FlutterZoomVideoSdkUser.jsonUser(user));
     params.put("message", message);
 
-    if (eventSink != null) {
-      eventSink.success(params);
-    }
+    eventSink.success(params);
 
   }
 
@@ -1344,9 +1299,7 @@ public class FlutterZoomVideoSdkPlugin implements FlutterPlugin, MethodCallHandl
     message.put("status", FlutterZoomVideoSdkLiveTranscriptionStatus.valueOf(status));
     params.put("message", message);
 
-    if (eventSink != null) {
-      eventSink.success(params);
-    }
+    eventSink.success(params);
 
   }
 
@@ -1363,9 +1316,7 @@ public class FlutterZoomVideoSdkPlugin implements FlutterPlugin, MethodCallHandl
     message.put("transcriptLanguage",  FlutterZoomVideoSdkILiveTranscriptionLanguage.jsonLanguage(transcriptLanguage));
     params.put("message", message);
 
-    if (eventSink != null) {
-      eventSink.success(params);
-    }
+    eventSink.success(params);
 
   }
 
@@ -1384,9 +1335,7 @@ public class FlutterZoomVideoSdkPlugin implements FlutterPlugin, MethodCallHandl
     message.put("proxyDescription",  handler.getProxyDescription());
     params.put("message", message);
 
-    if (eventSink != null) {
-      eventSink.success(params);
-    }
+    eventSink.success(params);
 
   }
 
@@ -1407,9 +1356,7 @@ public class FlutterZoomVideoSdkPlugin implements FlutterPlugin, MethodCallHandl
     message.put("certFingerprint",  info.getCertFingerprint());
     params.put("message", message);
 
-    if (eventSink != null) {
-      eventSink.success(params);
-    }
+    eventSink.success(params);
 
   }
 
@@ -1421,9 +1368,7 @@ public class FlutterZoomVideoSdkPlugin implements FlutterPlugin, MethodCallHandl
     Map<String, Object> message = new HashMap<>();
     message.put("user", FlutterZoomVideoSdkUser.jsonUser(user));
     params.put("message", message);
-    if (eventSink != null) {
-      eventSink.success(params);
-    }
+    eventSink.success(params);
   }
 
   @Override
@@ -1433,9 +1378,7 @@ public class FlutterZoomVideoSdkPlugin implements FlutterPlugin, MethodCallHandl
     Map<String, Object> message = new HashMap<>();
     message.put("messageInfo", FlutterZoomVideoSdkILiveTranscriptionMessageInfo.jsonMessageInfo(messageInfo));
     params.put("message", message);
-    if (eventSink != null) {
-      eventSink.success(params);
-    }
+    eventSink.success(params);
   }
 
   @Override
@@ -1446,9 +1389,7 @@ public class FlutterZoomVideoSdkPlugin implements FlutterPlugin, MethodCallHandl
     message.put("status", FlutterZoomVideoSdkNetworkStatus.valueOf(status));
     message.put("user", FlutterZoomVideoSdkUser.jsonUser(user));
     params.put("message", message);
-    if (eventSink != null) {
-      eventSink.success(params);
-    }
+    eventSink.success(params);
   }
 
   @Override
@@ -1462,9 +1403,7 @@ public class FlutterZoomVideoSdkPlugin implements FlutterPlugin, MethodCallHandl
     message.put("approved", isApproved);
     message.put("user", FlutterZoomVideoSdkUser.jsonUser(user));
     params.put("message", message);
-    if (eventSink != null) {
-      eventSink.success(params);
-    }
+    eventSink.success(params);
   }
 
   @Override
@@ -1481,9 +1420,7 @@ public class FlutterZoomVideoSdkPlugin implements FlutterPlugin, MethodCallHandl
     Map<String, Object> message = new HashMap<>();
     message.put("status", statusStr);
     params.put("message", message);
-    if (eventSink != null) {
-      eventSink.success(params);
-    }
+    eventSink.success(params);
   }
 
   @Override
@@ -1492,9 +1429,7 @@ public class FlutterZoomVideoSdkPlugin implements FlutterPlugin, MethodCallHandl
     Map<String, Object> params = new HashMap<>();
     params.put("name", "onAnnotationHelperCleanUp");
     params.put("message","onAnnotationHelperCleanUp");
-    if (eventSink != null) {
-      eventSink.success(params);
-    }
+    eventSink.success(params);
   }
 
   @Override
@@ -1506,9 +1441,7 @@ public class FlutterZoomVideoSdkPlugin implements FlutterPlugin, MethodCallHandl
     message.put("shareAction", FlutterZoomVideoSdkShareAction.jsonShareAction(shareAction));
     message.put("shareOwner", FlutterZoomVideoSdkUser.jsonUser(shareOwner));
     params.put("message", message);
-    if (eventSink != null) {
-      eventSink.success(params);
-    }
+    eventSink.success(params);
   }
 
   @Override
@@ -1524,9 +1457,7 @@ public class FlutterZoomVideoSdkPlugin implements FlutterPlugin, MethodCallHandl
     message.put("shareAction", FlutterZoomVideoSdkShareAction.jsonShareAction(shareAction));
     message.put("user", FlutterZoomVideoSdkUser.jsonUser(pUser));
     params.put("message", message);
-    if (eventSink != null) {
-      eventSink.success(params);
-    }
+    eventSink.success(params);
   }
 
   @Override
@@ -1538,9 +1469,7 @@ public class FlutterZoomVideoSdkPlugin implements FlutterPlugin, MethodCallHandl
     message.put("failReason", reasonStr);
     message.put("user", FlutterZoomVideoSdkUser.jsonUser(pUser));
     params.put("message", message);
-    if (eventSink != null) {
-      eventSink.success(params);
-    }
+    eventSink.success(params);
   }
 
   @Override
@@ -1550,9 +1479,7 @@ public class FlutterZoomVideoSdkPlugin implements FlutterPlugin, MethodCallHandl
     Map<String, Object> message = new HashMap<>();
     message.put("messageInfo", FlutterZoomVideoSdkILiveTranscriptionMessageInfo.jsonMessageInfo(messageInfo));
     params.put("message", message);
-    if (eventSink != null) {
-      eventSink.success(params);
-    }
+    eventSink.success(params);
   }
 
   @Override
@@ -1562,9 +1489,7 @@ public class FlutterZoomVideoSdkPlugin implements FlutterPlugin, MethodCallHandl
     Map<String, Object> message = new HashMap<>();
     message.put("privilege", FlutterZoomVideoSdkChatPrivilegeType.valueOf(currentPrivilege));
     params.put("message", message);
-    if (eventSink != null) {
-      eventSink.success(params);
-    }
+    eventSink.success(params);
 
   }
 
@@ -1576,9 +1501,7 @@ public class FlutterZoomVideoSdkPlugin implements FlutterPlugin, MethodCallHandl
     message.put("micVolume", micVolume);
     message.put("speakerVolume", speakerVolume);
     params.put("message", message);
-    if (eventSink != null) {
-      eventSink.success(params);
-    }
+    eventSink.success(params);
   }
 
   @Override
@@ -1588,9 +1511,7 @@ public class FlutterZoomVideoSdkPlugin implements FlutterPlugin, MethodCallHandl
     Map<String, Object> message = new HashMap<>();
     message.put("status", FlutterZoomVideoSdkTestMicStatus.valueOf(status));
     params.put("message", message);
-    if (eventSink != null) {
-      eventSink.success(params);
-    }
+    eventSink.success(params);
   }
   @Override
   public void onCalloutJoinSuccess(ZoomVideoSDKUser user,String phoneNumber) {
@@ -1600,9 +1521,7 @@ public class FlutterZoomVideoSdkPlugin implements FlutterPlugin, MethodCallHandl
     message.put("phoneNumber", phoneNumber);
     message.put("user", FlutterZoomVideoSdkUser.jsonUser(user));
     params.put("message", message);
-    if (eventSink != null) {
-      eventSink.success(params);
-    }
+    eventSink.success(params);
   }
 
   @Override
@@ -1622,9 +1541,7 @@ public class FlutterZoomVideoSdkPlugin implements FlutterPlugin, MethodCallHandl
     Map<String, Object> message = new HashMap<>();
     message.put("status", FlutterZoomVideoSdkUVCCameraStatus.valueOf(status));
     params.put("message", message);
-    if (eventSink != null) {
-      eventSink.success(params);
-    }
+    eventSink.success(params);
   }
 
   @Override
@@ -1639,9 +1556,7 @@ public class FlutterZoomVideoSdkPlugin implements FlutterPlugin, MethodCallHandl
     Map<String, Object> message = new HashMap<>();
     message.put("changedUsers", FlutterZoomVideoSdkUser.jsonUserArray(userList));
     params.put("message", message);
-    if (eventSink != null) {
-      eventSink.success(params);
-    }
+    eventSink.success(params);
   }
 
   @Override
@@ -1672,6 +1587,12 @@ public class FlutterZoomVideoSdkPlugin implements FlutterPlugin, MethodCallHandl
   @Override
   public void onStopIncomingLiveStreamResponse(boolean bSuccess, String streamKeyID) {
 
+  @Override
+  public void onSubSessionManagerHandle(ZoomVideoSDKSubSessionManager subSessionManager) {
+    Log.d(DEBUG_TAG, "onSubSessionManagerHandle");
+    // SubSession functionality can be added in the future if needed
+  }
+
   }
 
   // -----------------------------------------------------------------------------------------------
@@ -1687,9 +1608,7 @@ public class FlutterZoomVideoSdkPlugin implements FlutterPlugin, MethodCallHandl
   }
 
   private void sendEvent(Map<String, Object> params) {
-    if (eventSink != null) {
-      eventSink.success(params);
-    }
+    eventSink.success(params);
   }
 
   @Override
